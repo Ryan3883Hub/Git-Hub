@@ -14,5 +14,6 @@ pre { overflow-x: auto; padding: 1rem; border: 1px solid #8886; border-radius: 8
 table { border-collapse: collapse; width: 100%; }
 th, td { border: 1px solid #8886; padding: .55rem; text-align: left; vertical-align: top; }
 .status-ok { color: #16803a; font-weight: 700; }
+.status-pending { color: #c77b00; font-weight: 700; }
 .warning { border-left: 4px solid #c77b00; padding-left: 1rem; }
 footer { margin-top: 3rem; color: #666; }
