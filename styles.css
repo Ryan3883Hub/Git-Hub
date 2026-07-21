@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+  line-height: 1.65;
+}
+body {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 40px 24px 72px;
+}
+nav a { margin-right: 1rem; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+pre { overflow-x: auto; padding: 1rem; border: 1px solid #8886; border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #8886; padding: .55rem; text-align: left; vertical-align: top; }
+.status-ok { color: #16803a; font-weight: 700; }
+.warning { border-left: 4px solid #c77b00; padding-left: 1rem; }
+footer { margin-top: 3rem; color: #666; }
