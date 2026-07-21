@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SCI-review 密钥吊销处置流程</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<p><a href="index.html">返回信任中心</a></p><h1>SCI-review 密钥吊销处置流程</h1>
+<ol><li>通过公开 GitHub Issues 报告疑似泄露、异常签名、权限失控或渠道被篡改。</li><li>维护者将吊销状态改为 <code>UNDER_REVIEW</code>，暂停使用该 Key ID 的新签名、发布、安装和更新。</li><li>若确认泄露或不可恢复失控，将状态改为 <code>REVOKED</code>，记录时间、原因、受影响版本和处置范围。</li><li>停止分发由该 Key ID 签署的受影响4.0与4.1发布物，并通知用户停止新安装或更新。</li><li>在包外生成新密钥，通过两个不同 HTTPS 主机重新公布公钥、Key ID 与指纹。</li><li>取得用户对新 Key ID 的明确授权，重新完成发布门、macOS动态验证和签名；不得修改旧签名或把旧版本静默替换为同版本新树。</li><li>在主、备渠道持续保留旧 Key ID 的吊销记录和恢复建议。</li></ol>
+<p>紧急联系入口：<a href="https://github.com/Ryan3883Hub/Git-Hub/issues">https://github.com/Ryan3883Hub/Git-Hub/issues</a></p>
+</body></html>
